@@ -10,13 +10,13 @@ Va dans **[Releases](https://github.com/Baskohdev/Streamowl/releases/latest)**, 
 
 | Ordinateur | Fichier |
 |---|---|
-| **Mac** (puce Apple M1 ou plus récente) | `Streamowl-mac.zip` |
+| **Mac** (puce Apple M1 ou plus récente) | `Streamowl-mac.dmg` |
 | **Windows** (10 ou 11, 64 bits) | `Streamowl-Windows.exe` |
 | **Linux** | Bientôt |
 
 ### Installer sur Mac
 
-1. Décompresse le fichier, puis glisse **Streamowl** dans le dossier **Applications**.
+1. Ouvre `Streamowl-mac.dmg`, puis glisse **Streamowl** sur **Applications**.
 2. Ouvre-la. Au premier lancement, macOS la bloque, car elle n'est pas encore signée par Apple : va dans **Réglages Système › Confidentialité et sécurité**, puis clique sur **Ouvrir quand même**.
 
 ### Installer sur Windows
