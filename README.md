@@ -12,7 +12,7 @@ Va dans **[Releases](https://github.com/Baskohdev/Streamowl/releases/latest)**, 
 |---|---|
 | **Mac** (puce Apple M1 ou plus récente) | `Streamowl-mac.dmg` |
 | **Windows** (10 ou 11, 64 bits) | `Streamowl-Windows.exe` |
-| **Linux** | Bientôt |
+| **Linux** (64 bits) | `Streamowl-Linux.tar.gz` |
 
 ### Installer sur Mac
 
@@ -24,9 +24,14 @@ Va dans **[Releases](https://github.com/Baskohdev/Streamowl/releases/latest)**, 
 1. Ouvre `Streamowl-Windows.exe`.
 2. Un écran bleu peut s'afficher, car l'application n'est pas encore signée : clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
+### Installer sur Linux
+
+1. Décompresse `Streamowl-Linux.tar.gz` où tu veux.
+2. Ouvre le dossier, puis lance `./streamowl`. Si rien ne s'ouvre, le fichier `LISEZ-MOI.txt` donne les paquets à installer.
+
 Le Studio existe seulement sur Mac.
 
-Au premier lancement, Streamowl télécharge aussi les images de Minecraft chez Mojang (environ 40 Mo).
+Au premier lancement, connecte-toi avec ton compte gratuit. Streamowl télécharge aussi les images de Minecraft chez Mojang (environ 40 Mo).
 
 ## Mettre à jour
 
